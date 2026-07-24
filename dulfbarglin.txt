@@ -1,318 +1,317 @@
 title:dulfbarglin
 
 // Duty Bound ()
-dimwishlist:item=260532765&perks=2289534249,95528736,3454102905
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=89693562&perks=2289534249,95528736
 
 
 // Duty Bound ()
-dimwishlist:item=260532765&perks=1517798362,3425386926,3846229553
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=89693562&perks=1517798362,1226351311
 
 
 // Duty Bound ()
-dimwishlist:item=260532765&perks=3828510309,1226351311
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=89693562&perks=3828510309,3425386926
 
 
-// Rufus's Fury (Adept) ()
-dimwishlist:item=342514437&perks=3418782618,3215448563,3186078099
+// Duty Bound ()
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=260532765&perks=2289534249,95528736
 
 
-// Rufus's Fury (Adept) ()
-dimwishlist:item=342514437&perks=923806249,4104185692
+// Duty Bound ()
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=260532765&perks=1517798362,1226351311
 
 
-// Rufus's Fury (Adept) ()
-dimwishlist:item=342514437&perks=1523832109,831391274
-
-
-// Rufus's Fury ()
-dimwishlist:item=484515708&perks=3418782618,3215448563,3186078099
-
-
-// Rufus's Fury ()
-dimwishlist:item=484515708&perks=923806249,4104185692
-
-
-// Rufus's Fury ()
-dimwishlist:item=484515708&perks=1523832109,831391274
+// Duty Bound ()
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=260532765&perks=3828510309,3425386926
 
 
 // Adamantite ()
-dimwishlist:item=621450049&perks=2980589453,2109543898,816963252
+//notes: Smallbore/Flared/Range MW
+dimwishlist:item=621450049&perks=2980589453,2298656195
 
 
 // Adamantite ()
-dimwishlist:item=621450049&perks=3201496230,960997401,878237828
+//notes: Smallbore/Flared/Range MW
+dimwishlist:item=621450049&perks=3201496230,960997401
 
 
 // Adamantite ()
-dimwishlist:item=621450049&perks=1820235745,3764420437
-
-
-// Auric Disabler ()
-dimwishlist:item=702001725&perks=831391274,95528736,65797256
-
-
-// Auric Disabler ()
-dimwishlist:item=702001725&perks=2848615171,2109543898,1673863459
-
-
-// Auric Disabler ()
-dimwishlist:item=702001725&perks=923806249,960997401,2839173408
+//notes: Smallbore/Flared/Range MW
+dimwishlist:item=621450049&perks=3523296417,2109543898
 
 
 // Steelfeather Repeater ()
-dimwishlist:item=771811870&perks=2289534249,1226351311,2838996248
+//notes: Smallbore/Ricochet/Range MW
+dimwishlist:item=771811870&perks=2289534249,1226351311
 
 
 // Steelfeather Repeater ()
-dimwishlist:item=771811870&perks=1820235745
+//notes: Smallbore/Ricochet/Range MW
+dimwishlist:item=771811870&perks=1631667848,4082225868
+
+
+// Steelfeather Repeater ()
+//notes: Smallbore/Ricochet/Range MW
+dimwishlist:item=771811870&perks=1820235745,3708227201
 
 
 // Chroma Rush ()
-dimwishlist:item=771811871&perks=2289534249,3891536761,3404929162
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=771811871&perks=2289534249,3891536761
 
 
 // Chroma Rush ()
-dimwishlist:item=771811871&perks=1820235745,3425386926
-
-
-// Chroma Rush ()
+//notes: Hammer/Flared/Range MW
 dimwishlist:item=771811871&perks=1517798362,1226351311
 
 
-// Giver's Blessing ()
-dimwishlist:item=970034755&perks=3418782618,3891536761,1906137414
+// Chroma Rush ()
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=771811871&perks=1820235745,3425386926
 
 
 // Giver's Blessing ()
+//notes: Hammer/Ricochet/Range MW
+dimwishlist:item=970034755&perks=3418782618,3891536761
+
+
+// Giver's Blessing ()
+//notes: Hammer/Ricochet/Range MW
 dimwishlist:item=970034755&perks=3700496672,4049631843
 
 
 // Tigerspite ()
-dimwishlist:item=1709137958&perks=2289534249,95528736,930692523
+//notes: Fluted/Ricochet/Reload MW
+dimwishlist:item=1709137958&perks=2289534249,95528736
 
 
 // Tigerspite ()
+//notes: Fluted/Ricochet/Reload MW
+dimwishlist:item=1709137958&perks=3700496672,3891536761
+
+
+// Tigerspite ()
+//notes: Fluted/Ricochet/Reload MW
 dimwishlist:item=1709137958&perks=1517798362,4049631843
 
 
-// Tigerspite ()
-dimwishlist:item=1709137958&perks=1820235745,3891536761
+// DECATUR 02 ()
+//notes: Smallbore/Flared/Range MW
+dimwishlist:item=1850748385&perks=2980589453,2298656195
 
 
 // DECATUR 02 ()
-dimwishlist:item=1850748385&perks=2980589453,2298656195,3018257738
-
-
-// DECATUR 02 ()
+//notes: Smallbore/Flared/Range MW
 dimwishlist:item=1850748385&perks=2922950962,657025441
 
 
 // DECATUR 02 ()
-dimwishlist:item=1850748385&perks=3828510309,3081867624
-
-
-// The Forward Path ()
-dimwishlist:item=1884897338&perks=1820235745,95528736,3989629871
-
-
-// The Forward Path ()
-dimwishlist:item=1884897338&perks=923806249,831391274
-
-
-// The Forward Path ()
-dimwishlist:item=1884897338&perks=2779035018,960997401
+//notes: Smallbore/Flared/Range MW
+dimwishlist:item=1850748385&perks=2922950962,3081867624
 
 
 // Lethal Abundance ()
-dimwishlist:item=1884897339&perks=3418782618,95528736,3989629871
+//notes: Fluted/Flared/Stability MW
+dimwishlist:item=1884897339&perks=3418782618,95528736
 
 
 // Lethal Abundance ()
+//notes: Fluted/Flared/Stability MW
 dimwishlist:item=1884897339&perks=960997401,4049631843
 
 
 // Lethal Abundance ()
+//notes: Fluted/Flared/Stability MW
 dimwishlist:item=1884897339&perks=923806249,2109543898
 
 
 // Herod-C ()
-dimwishlist:item=2065366342&perks=1354429876,124408337,515704826
+//notes: Fluted/Flared/Range MW
+dimwishlist:item=2065366342&perks=1354429876,124408337
 
 
 // Herod-C ()
-dimwishlist:item=2065366342&perks=1583705720,4049631843,1607056502
+//notes: Fluted/Flared/Range MW
+dimwishlist:item=2065366342&perks=1583705720,4049631843
 
 
 // Herod-C ()
+//notes: Fluted/Flared/Range MW
 dimwishlist:item=2065366342&perks=1820235745,4104185692
 
 
 // Breakneck ()
-dimwishlist:item=2065366343&perks=3828510309,95528736,515704826
+//notes: Fluted/Ricochet/Reload MW
+dimwishlist:item=2065366343&perks=1820235745,95528736
 
 
 // Breakneck ()
-dimwishlist:item=2065366343&perks=1820235745,1774574192
-
-
-// Breakneck ()
+//notes: Fluted/Ricochet/Reload MW
 dimwishlist:item=2065366343&perks=3700496672,3891536761
 
 
-// Origin Story ()
-dimwishlist:item=2188356726&perks=4071163871,95528736,3846229553
+// Breakneck ()
+//notes: Fluted/Ricochet/Reload MW
+dimwishlist:item=2065366343&perks=3828510309,1774574192
 
 
 // Origin Story ()
+//notes: Fluted/Ricochet/Reload MW
+dimwishlist:item=2188356726&perks=4071163871,95528736
+
+
+// Origin Story ()
+//notes: Fluted/Ricochet/Reload MW
 dimwishlist:item=2188356726&perks=243981275,3891536761
 
 
 // Origin Story ()
+//notes: Fluted/Ricochet/Reload MW
 dimwishlist:item=2188356726&perks=3619207468,3425386926
 
 
 // Pluperfect ()
-dimwishlist:item=2203881482&perks=3418782618,3891536761,415411839
+//notes: Fluted/Flared/Reload MW
+dimwishlist:item=2203881482&perks=3418782618,3891536761
 
 
 // Pluperfect ()
-dimwishlist:item=2203881482&perks=3828510309,1226351311
+//notes: Fluted/Flared/Reload MW
+dimwishlist:item=2203881482&perks=1517798362,1226351311
 
 
 // Pluperfect ()
-dimwishlist:item=2203881482&perks=1517798362,3425386926
+//notes: Fluted/Flared/Reload MW
+dimwishlist:item=2203881482&perks=3828510309,3425386926
 
 
 // Seventh Seraph Carbine ()
-dimwishlist:item=2560370239&perks=1523832109,95528736,3879154694
+//notes: Fluted/Seraph/Reload MW
+dimwishlist:item=2560370239&perks=1523832109,95528736
 
 
 // Seventh Seraph Carbine ()
-dimwishlist:item=2560370239&perks=243981275,1226351311,566815328
+//notes: Fluted/Seraph/Reload MW
+dimwishlist:item=2560370239&perks=1517798362,1226351311
 
 
 // Seventh Seraph Carbine ()
-dimwishlist:item=2560370239&perks=3828510309,3891536761
+//notes: Fluted/Seraph/Reload MW
+dimwishlist:item=2560370239&perks=243981275,3891536761
 
 
 // Chroma Rush ()
-dimwishlist:item=2598420927&perks=1820235745,4104185692,3404929162
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=2598420927&perks=1820235745,4104185692
 
 
 // Intercalary ()
-dimwishlist:item=2725426834&perks=3418782618,95528736,2597494435
+//notes: Smallbore/Ricochet/Range MW
+dimwishlist:item=2725426834&perks=3418782618,95528736
 
 
 // Intercalary ()
-dimwishlist:item=2725426834&perks=124408337,2109543898
+//notes: Smallbore/Ricochet/Range MW
+dimwishlist:item=2725426834&perks=124408337,4049631843
 
 
 // Intercalary ()
-dimwishlist:item=2725426834&perks=3523296417,3081867624
+//notes: Smallbore/Ricochet/Range MW
+dimwishlist:item=2725426834&perks=3523296417,2109543898
 
 
 // Krait ()
-dimwishlist:item=2852052802&perks=3643424744,4049631843,3988215619
+//notes: Hammer/Ricochet/Range MW
+dimwishlist:item=2852052802&perks=3643424744,4049631843
 
 
 // Krait ()
-dimwishlist:item=2852052802&perks=1583705720,4049631843
+//notes: Hammer/Ricochet/Range MW
+dimwishlist:item=2852052802&perks=1583705720,124408337
 
 
 // Everburning Glitz ()
-dimwishlist:item=2857870254&perks=243981275,3891536761,65797256
+//notes: Full/Ricochet/Range MW
+dimwishlist:item=2857870254&perks=2289534249,4049631843
 
 
 // Everburning Glitz ()
-dimwishlist:item=2857870254&perks=2289534249,4049631843,1673863459
+//notes: Full/Ricochet/Range MW
+dimwishlist:item=2857870254&perks=243981275,3891536761
 
 
 // Everburning Glitz ()
+//notes: Full/Ricochet/Range MW
 dimwishlist:item=2857870254&perks=1820235745,1089671869
 
 
 // Horror Story ()
-dimwishlist:item=2884070594&perks=1870851715,3324494224,2250679103
+//notes: Smallbore/Tactical/Range MW
+dimwishlist:item=2884070594&perks=3523296417,3324494224
 
 
 // Horror Story ()
-dimwishlist:item=2884070594&perks=3828510309,124408337,2509860981
+//notes: Smallbore/Tactical/Range MW
+dimwishlist:item=2884070594&perks=3828510309,124408337
 
 
 // Horror Story ()
-dimwishlist:item=2884070594&perks=3523296417,4104185692
+//notes: Smallbore/Tactical/Range MW
+dimwishlist:item=2884070594&perks=1870851715,4104185692
 
 
 // Adamantite ()
-dimwishlist:item=3229982889&perks=923806249,1089671869,878237828
-
-
-// Adamantite ()
-dimwishlist:item=3229982889&perks=1820235745,4104185692
-
-
-// Adamantite ()
-dimwishlist:item=3229982889&perks=692399809,2298656195
+//notes: Smallbore/Flared/Range MW
+dimwishlist:item=3229982889&perks=923806249,4104185692
 
 
 // Scathelocke ()
-dimwishlist:item=3332538050&perks=243981275,3891536761,2897898513
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=3332538050&perks=243981275,3891536761
 
 
 // Scathelocke ()
-dimwishlist:item=3332538050&perks=3418782618,4049631843,2120661319
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=3332538050&perks=3418782618,4049631843
 
 
 // Scathelocke ()
-dimwishlist:item=3332538050&perks=1820235745,1226351311
+//notes: Hammer/Flared/Range MW
+dimwishlist:item=3332538050&perks=3700496672,1226351311
 
 
 // Adamantite (Adept) ()
-dimwishlist:item=3485029080&perks=923806249,1089671869,878237828
-
-
-// Adamantite (Adept) ()
-dimwishlist:item=3485029080&perks=1820235745,4104185692
-
-
-// Adamantite (Adept) ()
-dimwishlist:item=3485029080&perks=692399809,2298656195
+//notes: Smallbore/Flared/Range MW
+dimwishlist:item=3485029080&perks=923806249,4104185692
 
 
 // BrayTech Werewolf ()
-dimwishlist:item=3558681245&perks=3418782618,95528736,2250679103
+//notes: Fluted/Ricochet/Reload MW
+dimwishlist:item=3558681245&perks=3418782618,95528736
 
 
 // BrayTech Werewolf ()
+//notes: Fluted/Ricochet/Reload MW
 dimwishlist:item=3558681245&perks=1820235745,3891536761
 
 
 // Veiled Threat ()
-dimwishlist:item=3685470415&perks=1119449540,124408337,253121539
-
-
-// Better Devils ()
-dimwishlist:item=4059111041&perks=1523832109,3038247973,1673863459
-
-
-// Better Devils ()
-dimwishlist:item=4059111041&perks=247725512,2720533289,2509860981
-
-
-// Better Devils ()
-dimwishlist:item=4059111041&perks=923806249,831391274
+//notes: Full/Accurized/Range MW
+dimwishlist:item=3685470415&perks=1119449540,124408337
 
 
 // Fair Judgment ()
-dimwishlist:item=4113452819&perks=3828510309,95528736,3846229553
+//notes: Smallbore/Ricochet/Reload MW
+dimwishlist:item=4113452819&perks=3828510309,95528736
 
 
 // Fair Judgment ()
+//notes: Smallbore/Ricochet/Reload MW
 dimwishlist:item=4113452819&perks=3619207468,124408337
-
-
-// Fair Judgment ()
-dimwishlist:item=4113452819&perks=3993379141,4104185692
 
 
